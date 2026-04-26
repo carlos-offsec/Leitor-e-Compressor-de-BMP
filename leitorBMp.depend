@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1777239548 source:/home/c4o5/Desktop/cursos/universidadeHacker/leitorBMp/bmp.c
+	"bmp.h"
+
+1777223201 /home/c4o5/Desktop/cursos/universidadeHacker/leitorBMp/bmp.h
+	<stdio.h>
+
+1777240991 source:/home/c4o5/Desktop/cursos/universidadeHacker/leitorBMp/main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"bmp.h"
+
